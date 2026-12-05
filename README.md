@@ -114,13 +114,17 @@ O desenvolvimento é dividido em 5 etapas, com validação junto ao cliente ao f
 
 ## 📸 Screenshots
 
-> *Em breve: telas do catálogo, carrinho com QR Code Pix, hotel de plantas e dashboards.*
+> *Seguem algumas fotos de telas já desenvolvidas, Catálogo, detalhe da planta, Carrinho e Encomendas.
+> *Em breve: Carrinho com QR Code Pix, hotel de plantas e dashboards.*
+<img width="1280" height="1839" alt="Catálogo@1x" src="https://github.com/user-attachments/assets/71343b1f-4687-4726-9889-02f34481fcc3" />
 
-<!-- Exemplo:
-![Catálogo](docs/img/catalogo.png)
-![Pagamento Pix](docs/img/pix.png)
--->
+<img width="1280" height="1400" alt="Detalhe da planta@1x" src="https://github.com/user-attachments/assets/cc4b02d8-5fb1-4e5a-85b7-7bede9e82733" />
 
+<img width="1280" height="760" alt="Carrinho, checkout e Pix@1x" src="https://github.com/user-attachments/assets/a4df9bb6-8ea9-47de-a0e2-7c34085873ed" />
+
+<img width="1280" height="1521" alt="Encomendar uma planta@1x" src="https://github.com/user-attachments/assets/2189f508-2e8e-41dc-a340-183e2498df4e" />
+
+<img width="1280" height="860" alt="Acompanhar encomenda@1x" src="https://github.com/user-attachments/assets/7c6c61a2-ba50-42af-8869-f6903f6d0f6e" />
 ## 👨‍💻 Autor
 
 **Mateus Chaves Barbosa** — Desenvolvedor Back-end Java
