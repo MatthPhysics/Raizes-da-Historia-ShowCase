@@ -14,13 +14,13 @@
 
 ## 📌 Sobre o projeto
 
-O **Raízes da História** é um sistema completo para um negócio de plantas. Ele substitui processos manuais (pedidos por mensagem, controle de estoque em planilhas, reservas combinadas por telefone) por uma plataforma única, acessível pelo celular e instalável como aplicativo (PWA).
-
+O **Raízes da História** é um sistema completo para um negócio familiar (em que eu sou parte da família, inclusive) feito com muita consideração e carinho. O raízes da história é tocado por um grande amigo meu e por minha irmã, na cidade de Diadema-SP. Ele substitui processos manuais (pedidos por mensagem, controle de estoque em planilhas, reservas combinadas por telefone) por uma plataforma única, acessível pelo celular e instalável como aplicativo (PWA), facilitando os processos do negócio.
 O sistema atende dois perfis:
 
 - **Cliente:** navega pelo catálogo, compra com Pix, encomenda plantas específicas, reserva hospedagem para suas plantas e consulta a wiki.
 - **Administrador:** gerencia catálogo, estoque, produção, disponibilidade do hotel, conteúdo da wiki e acompanha as finanças por dashboards.
 
+Os requisitos funcionais foram decididos em reuniões com os clientes, o método de levantamento de requisitos utilizado foi o da entrevista, no formato funil (dedutivo). 
 ## ✨ Funcionalidades
 
 ### 🛒 Catálogo e vendas
